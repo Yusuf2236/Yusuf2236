@@ -1,6 +1,6 @@
 # Hi, I'm Yusuf Usmonov 👋
 
-**Python backend & AI developer** from Tashkent, Uzbekistan · **Flutter** · **Cybersecurity** student at Profi University
+**Python backend & AI developer** from Tashkent, Uzbekistan · **Flutter** · **Cybersecurity** 
 
 I build backend services and REST APIs with Python, integrate AI (NLP, speech, LLM), and develop mobile apps with Flutter. I also have 1.5+ years of hands-on experience as a system administrator (Linux, Docker, networking, security).
 
