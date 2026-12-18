@@ -21,10 +21,12 @@ I build backend services and REST APIs with Python, integrate AI (NLP, speech, L
 
 | Project | Stack | Description |
 | --- | --- | --- |
-| [Weather Bot](https://github.com/Yusuf2236/yusuf) | Python, Telegram API | Telegram bot with OpenWeatherMap integration |
-| [workhub](https://github.com/Yusuf2236/workhub) | TypeScript | Work platform |
-| [vet.uz](https://github.com/Yusuf2236/vet.uz) | Dart / Flutter | Veterinary mobile app |
-| [error404](https://github.com/Yusuf2236/error404) | TypeScript | Web project |
+| [workhub](https://github.com/Yusuf2236/workhub) | Go, Next.js, PostgreSQL | Full-stack job platform monorepo |
+| [VIP UZBE (error404)](https://github.com/Yusuf2236/error404) | Next.js, Flutter, PHP | Luxury hotel booking platform |
+| [Smart Contract Audit Lab](https://github.com/Yusuf2236/smart-contract-audit-lab) | Solidity, Foundry, Slither | Security audits of smart contracts with PoC exploits |
+| [VetUz](https://github.com/Yusuf2236/vet.uz) | Flutter, Dart | Veterinary super app for Uzbekistan |
+| [Weather Bot](https://github.com/Yusuf2236/weather-telegram-bot) | Python, Telegram API | Real-time weather via OpenWeatherMap |
+| [Flavora.uz](https://github.com/Yusuf2236/flavora.uz) | PHP, MySQL | Online restaurant platform |
 
 ### 📫 Contact
 
